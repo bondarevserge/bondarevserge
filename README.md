@@ -1,16 +1,35 @@
-## Hi there 👋
+# Sergei Bondarev
 
-<!--
-**bondarevserge/bondarevserge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Helsinki-based audiovisual researcher and builder. Twenty-five years across
+exhibition, distribution, acquisitions and the film trade press — founder of
+Kinometro.ru, first chief editor of Bulletin Kinoprokatchika (2003–2008),
+distribution at Volga Film Company and Central Partnership (2008–2010).
+IRIS correspondent for the European Audiovisual Observatory since 2026.
+Publisher of Close In (close-in.fi), a public ledger of Nordic–Baltic
+audiovisual decisions.
 
-Here are some ideas to get you started:
+## What I build here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open, primary-source verification infrastructure for audiovisual law and
+film funding — tools that check a claim against the controlling source,
+show the exact place in it, and abstain when the record does not settle it.
+Built for researchers, distributors, exhibitors and policy staff who cannot
+afford a confident wrong answer.
+
+- **nordic-baltic-law-routes** — AV, copyright and media-law verifier for
+  DK/FI/NO/SE/LV/LT/EE plus EU acts; transition gate, link healer, MCP server.
+  Stdlib Python, EN/FR.
+- **av-claims-bench** — 75-claim benchmark of Nordic/Baltic/EU AV-law and
+  film-funding traps, for testing whether a model verifies or guesses.
+- **local-evidence-vault** — vector-free local evidence vault: streaming
+  SHA-256 re-verification, W3C TextQuoteSelector, PROV-DM auditing, MCP.
+- **nordic-baltic-screen-awards** — cross-registry dataset and exact-title
+  joiner for official Nordic, Baltic and Eurimages production awards.
+
+573 tests across the four repositories, all passing when last run in full.
+MIT code, CC-BY-4.0 data where applicable, CITATION.cff in each repo.
+These are early, single-maintainer tools with no user base yet — maintained
+in the open because the verification layer for this sector should be public
+infrastructure, not a private notebook.
+
+ORCID 0009-0001-6912-7216 · Helsinki, Finland
