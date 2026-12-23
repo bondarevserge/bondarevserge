@@ -1,7 +1,7 @@
 # Sergei Bondarev
 
 Helsinki-based audiovisual researcher and builder. Twenty-five years across
-exhibition, distribution, acquisitions and the film trade press — founder of
+exhibition, distribution, acquisitions and the film trade press — co-founder of
 Kinometro.ru, first chief editor of Bulletin Kinoprokatchika (2003–2008),
 distribution at Volga Film Company and Central Partnership (2008–2010).
 IRIS correspondent for the European Audiovisual Observatory since 2026.
