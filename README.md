@@ -1,12 +1,15 @@
 # Sergei Bondarev
 
-Helsinki-based audiovisual researcher and builder. Twenty-five years across
+Audiovisual policy researcher, film market analyst and journalist in Helsinki.
+I build [tools](https://close-in.fi/tools/) to compare cinema listings, check box office data and trace grants.
+
+I publish [Close In](https://close-in.fi/).
+
+Twenty-five years across
 exhibition, distribution, acquisitions and the film trade press — co-founder of
 Kinometro.ru, first chief editor of Bulletin Kinoprokatchika (2003–2008),
 distribution at Volga Film Company and Central Partnership (2008–2010).
 IRIS correspondent for the European Audiovisual Observatory since 2026.
-Publisher of Close In (close-in.fi), a public ledger of Nordic–Baltic
-audiovisual decisions.
 
 ## What I build here
 
@@ -32,4 +35,4 @@ These are early, single-maintainer tools with no user base yet — maintained
 in the open because the verification layer for this sector should be public
 infrastructure, not a private notebook.
 
-ORCID 0009-0001-6912-7216 · Helsinki, Finland
+[ORCID 0009-0001-6912-7216](https://orcid.org/0009-0001-6912-7216) · Helsinki, Finland
